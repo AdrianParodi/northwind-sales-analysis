@@ -1,0 +1,31 @@
+# Local files and private documentation
+/local/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Microsoft Office temporary files
+~$*
+*.tmp
+
+# Environment variables and credentials
+.env
+.env.*
+
+# VS Code configuration
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# Windows Zone Identifier metadata
+*:Zone.Identifier
