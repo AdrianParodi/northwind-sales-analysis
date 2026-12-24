@@ -2,7 +2,7 @@
 
 How concentrated are Northwind’s sales, and how reliably does the company ship orders? This Excel project connects six MySQL tables through Power Query to analyze **830 orders** across **89 customers** from July 1996 to May 1998.
 
-[Download the Excel workbook](Northwind.xlsx) · [Explore the Power Query code](power-query/README.md) · [View the data model](images/data-model.png)
+[Download the Excel workbook](https://github.com/AdrianParodi/northwind-sales-analysis/raw/refs/heads/main/Northwind.xlsx) · [Explore the Power Query code](power-query/README.md) · [View the data model](images/data-model.png)
 
 ![Northwind dashboard showing monthly revenue, leading categories, customers, markets and shipping performance](images/dashboard.png)
 
